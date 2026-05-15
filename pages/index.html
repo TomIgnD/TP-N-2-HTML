@@ -1,11 +1,180 @@
+
 <!DOCTYPE html>
-<html lang="en">
+
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cabañas HTML</title>
+
+    <title>Cabañas Daroca</title>
+
+    <meta
+        name="Description"
+        content="Cabañas Daroca ofrece cabañas para vacaciones en San Martin de los Andes"
+    />
+
+    <link rel="stylesheet" href="../styles/styles.css" />
 </head>
+
 <body>
-    
+
+    <header class="header">
+
+        <div class="logo-container">
+
+            <img src="../assets/Cabañas_Daroca_Logo.webp" alt="Logo Cabañas Daroca" class="logo">
+
+            <h1>Cabañas Daroca</h1>
+        </div>
+
+        <nav>
+
+            <ul>
+                <li>
+                    <a href="#hero">Inicio</a>
+                </li>
+
+                <li>
+                    <a href="#cabanas">Cabañas</a>
+                </li>
+
+                <li>
+                    <a href="#servicios">Servicios</a>
+                </li>
+
+                <li>
+                    <a href="#contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="hero">
+
+            <h2>Descansá en la Patagonia</h2>
+
+            <p>
+                <mark><strong>Promoción especial este invierno</strong></mark>
+            </p>
+
+            <p>
+                Oferta válida hasta
+                <time>31 de agosto de 2026</time>
+            </p>
+        </section>
+
+        <section id="cabanas">
+
+            <h2>Nuestras cabañas</h2>
+
+            <div class="card-container">
+
+                <article class="cabana-card">
+
+                    <img src="../assets/cabana1.webp" alt="Cabaña Lago Azul">
+
+                    <h3>Cabaña Lago Azul</h3>
+
+                    <p>Cabaña para 2 personas con vista al lago.</p>
+
+                    <a href="../pages/cabana1.html" target="_blank">Ver cabaña</a>
+                </article>
+
+                <article class="cabana-card">
+
+                    <img src="../assets/cabana2.webp" alt="Cabaña Bosque Sur">
+
+                    <h3>Cabaña Bosque Sur</h3>
+
+                    <p>Cabaña familiar rodeada de bosque.</p>
+
+                    <a href="../pages/cabana2.html" target="_blank">Ver cabaña</a>
+                </article>
+
+                <article class="cabana-card">
+
+                    <img src="../assets/cabana3.webp" alt="Cabaña Montaña Blanca">
+
+                    <h3>Cabaña Montaña Blanca</h3>
+
+                    <p>Cabaña premium con vista a la montaña.</p>
+
+                    <a href="../pages/cabana3.html" target="_blank">Ver cabaña</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="servicios">
+
+            <h2>Servicios</h2>
+
+            <ul>
+                <li>WiFi</li>
+                <li>Estacionamiento</li>
+                <li>Parrilla</li>
+                <li>Cocina completa</li>
+            </ul>
+        </section>
+
+        <section id="contacto">
+
+            <h2>Contacto</h2>
+
+            <form action="/contact.php">
+
+                <div>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Ingrese su nombre">
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Ingrese su email">
+                </div>
+
+                <div>
+                    <label for="fecha">Fecha de reserva</label>
+                    <input type="datetime-local" id="fecha">
+                </div>
+
+                <textarea id="mensaje"></textarea>
+
+                <input type="submit" />
+            </form>
+        </section>
+    </main>
+
+    <footer>
+
+        <div class="column-container">
+
+            <div class="element-1 logo">
+                <img src="../assets/Cabañas_Daroca_Logo.webp" alt="logo">
+                <h2>Cabañas Daroca</h2>
+            </div>
+
+            <div class="element-2">
+                <address>San Martin de los Andes</address>
+            </div>
+
+            <div class="element-3">
+
+                <p>Seguinos en:</p>
+
+                <ol>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="tel:2944123456">Telefono</a></li>
+                    <li><a href="mailto:cabanasdaroca@gmail.com">Correo</a></li>
+                </ol>
+            </div>
+        </div>
+
+        <small>
+            © Cabañas Daroca
+        </small>
+    </footer>
 </body>
 </html>
